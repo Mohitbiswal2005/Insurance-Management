@@ -1,7 +1,6 @@
-Insurance Policy Management System
-Company: ABC Insurance
-Project: Policy Management
-Version: 1.0
-Purpose:
-To maintain insurance policy,
-customer, premium and claim information.
+Insurance Policy Details
+Policy ID: POL1001
+Policy Type: Health Insurance
+Policy Duration: 1 Year
+Coverage Amount: 500000
+Policy Status: Active
